@@ -1,4 +1,6 @@
-# 🚀 AI Governance Platform - Complete Guide
+# Maharashtra AI Governance Platform
+
+**Project status** · A prototype for exploring public service data in Maharashtra. The dashboard brings together demand forecasting, infrastructure risk estimates and citizen feedback analysis. Its Gemini assistant uses document retrieval to answer questions about the data. Treat predictions as exploratory outputs.
 
 **Maharashtra 2025 | Powered by Gemini AI**
 
