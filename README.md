@@ -497,4 +497,8 @@ http://localhost:5000
 
 **Made with ❤️ for Maharashtra Governance**
 
-"# Ai-Governance-" 
+"# Ai-Governance-"
+
+## License
+
+The [MIT License](LICENSE) applies to the original application code. Datasets, saved model files and third-party services are outside this grant and may have separate usage terms.
